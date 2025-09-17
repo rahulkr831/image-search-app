@@ -48,12 +48,15 @@ async function searchImages() {
 	if (page > 1) {
 		document.getElementById('show-more-button').style.display = "block";
 	}
-	//console.log(url);
+	console.log(url);
 
 }
 
 form.addEventListener("submit", (event) => {
 	event.preventDefault();
 	page = 1;
+	searchImages();
+});
+document.getElementById('show-more-button').addEventListener("click", () => {
 	searchImages();
 });
