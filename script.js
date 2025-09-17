@@ -5,7 +5,7 @@ async function searchImages() {
 
 	let inputData = document.getElementById('searchInput').value;
 	const apiKey = "rciUfZDmffc8CMx0LmdQJa512HqRUoFl8ohDTsep50johxoM3HfdQkd1";
-	const url = `https://api.pexels.com/v1/search?query=${inputData}&per_page=10&page=${page}`;
+	const url = `https://api.pexels.com/v1/search?query=${inputData}&per_page=12&page=${page}`;
 
 	const response = await fetch(url, {
 		headers: {
